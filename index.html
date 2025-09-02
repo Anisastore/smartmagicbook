@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART MAGIC BOOK - Buku Ajaib untuk Belajar Seru</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #FFF9F0;
+            color: #5A4A3A;
+        }
+        .gold-text {
+            background: linear-gradient(90deg, #D4AF37 0%, #F9D423 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .promo-badge {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .product-card {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+        .testimonial-card {
+            background: linear-gradient(135deg, #FFF9F0 0%, #FFF0D9 100%);
+            border-left: 4px solid #D4AF37;
+        }
+        .countdown-box {
+            background: linear-gradient(135deg, #D4AF37 0%, #F9D423 100%);
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- Header Section -->
+    <header class="bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold gold-text">SMART MAGIC BOOK</h1>
+            <div class="flex items-center space-x-4">
+                <span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-medium">🔥 PROMO</span>
+                <i data-feather="shopping-cart" class="text-amber-600"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden">
+        <div class="container mx-auto px-4 py-8">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4 gold-text">SMART MAGIC BOOK</h1>
+                    <p class="text-lg mb-6">📘 Magic Workbook Smart Writing Book<br>
+                    Belajar Jadi Seru, Menulis Jadi Mainan! ✏️🧠</p>
+                    
+                    <p class="mb-4">Buku ajaib yang bikin anak betah belajar sambil bermain.</p>
+                    
+                    <div class="bg-amber-50 border-l-4 border-amber-400 p-4 mb-6">
+                        <p class="font-medium">✨ Lebih serunya lagi… BUKU INI BISA DIPAKAI ULANG!</p>
+                        <p>Tulis ➤ Hapus ➤ Ulangi lagi... dan lagi! 🎨♻️</p>
+                    </div>
+                    
+                    <p class="mb-6">🧒👧 100% Belajar sambil bermain, tanpa bosan!</p>
+                    <p>Cocok untuk anak usia dini yang sedang eksplor dunia huruf dan angka</p>
+                    
+                    <div class="mt-8">
+                        <a href="#order" class="bg-gradient-to-r from-amber-500 to-amber-600 text-white px-8 py-3 rounded-full font-bold hover:shadow-lg transition-all duration-300 inline-block">
+                            PESAN SEKARANG
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://cdn.orderonline.id/uploads/images_2021171756830480371.png" alt="Smart Magic Book" class="w-full h-auto rounded-lg shadow-xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 gold-text">✨ Keunggulan Smart Writing Book</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-amber-50 p-6 rounded-lg product-card">
+                    <div class="text-amber-600 mb-4">
+                        <i data-feather="star" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">100% Produk Baru & Berkualitas Tinggi!</h3>
+                    <p class="text-gray-600">Bahan premium yang tahan lama dan aman untuk anak-anak.</p>
+                </div>
+                
+                <div class="bg-amber-50 p-6 rounded-lg product-card">
+                    <div class="text-amber-600 mb-4">
+                        <i data-feather="palette" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Isi Lengkap: Mewarnai + Permainan Kognitif</h3>
+                    <p class="text-gray-600">Kombinasi sempurna antara belajar dan bermain.</p>
+                </div>
+                
+                <div class="bg-amber-50 p-6 rounded-lg product-card">
+                    <div class="text-amber-600 mb-4">
+                        <i data-feather="activity" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Asah Skill Motorik Halus & Fokus Anak</h3>
+                    <p class="text-gray-600">Melatih koordinasi mata dan tangan dengan cara menyenangkan.</p>
+                </div>
+                
+                <div class="bg-amber-50 p-6 rounded-lg product-card">
+                    <div class="text-amber-600 mb-4">
+                        <i data-feather="book-open" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Alternatif Belajar Seru Pra-Sekolah!</h3>
+                    <p class="text-gray-600">Persiapan ideal untuk anak sebelum masuk sekolah formal.</p>
+                </div>
+                
+                <div class="bg-amber-50 p-6 rounded-lg product-card">
+                    <div class="text-amber-600 mb-4">
+                        <i data-feather="eye" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Melatih Visual, Tangan, dan Otak Secara Bersamaan</h3>
+                    <p class="text-gray-600">Stimulasi perkembangan kognitif secara komprehensif.</p>
+                </div>
+                
+                <div class="bg-amber-50 p-6 rounded-lg product-card">
+                    <div class="text-amber-600 mb-4">
+                        <i data-feather="edit-3" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Belajar Cara Pegang Pensil dengan Benar Sejak Dini</h3>
+                    <p class="text-gray-600">Membentuk kebiasaan baik dalam menulis sejak awal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Gallery -->
+    <section class="py-12 bg-amber-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 gold-text">📸 Detail Produk</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-4 rounded-lg shadow-md">
+                    <img src="https://cdn.orderonline.id/uploads/images_9496391756830478860.png" alt="Smart Magic Book" class="w-full h-auto rounded">
+                    <p class="mt-4 text-center font-medium">Buku dengan berbagai aktivitas menarik</p>
+                </div>
+                
+                <div class="bg-white p-4 rounded-lg shadow-md">
+                    <img src="https://cdn.orderonline.id/uploads/images_4469471756830478844.png" alt="Smart Magic Book" class="w-full h-auto rounded">
+                    <p class="mt-4 text-center font-medium">Desain colorful yang disukai anak-anak</p>
+                </div>
+                
+                <div class="bg-white p-4 rounded-lg shadow-md">
+                    <img src="https://cdn.orderonline.id/uploads/images_8541091756830479720.png" alt="Smart Magic Book" class="w-full h-auto rounded">
+                    <p class="mt-4 text-center font-medium">Material berkualitas dan tahan lama</p>
+                </div>
+                
+                <div class="bg-white p-4 rounded-lg shadow-md">
+                    <img src="https://cdn.orderonline.id/uploads/images_3917771756830478801.png" alt="Smart Magic Book" class="w-full h-auto rounded">
+                    <p class="mt-4 text-center font-medium">Beragam aktivitas edukatif</p>
+                </div>
+                
+                <div class="bg-white p-4 rounded-lg shadow-md">
+                    <img src="https://cdn.orderonline.id/uploads/images_1475081756830478753.png" alt="Smart Magic Book" class="w-full h-auto rounded">
+                    <p class="mt-4 text-center font-medium">Ukuran ideal untuk anak-anak</p>
+                </div>
+                
+                <div class="bg-white p-4 rounded-lg shadow-md">
+                    <img src="https://cdn.orderonline.id/uploads/images_2021171756830480371.png" alt="Smart Magic Book" class="w-full h-auto rounded">
+                    <p class="mt-4 text-center font-medium">Paket lengkap dengan alat tulis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Color Variants -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 gold-text">🎨 Varian Warna Tersedia</h2>
+            
+            <div class="flex flex-wrap justify-center gap-6">
+                <div class="w-32 h-32 rounded-full bg-blue-200 border-4 border-white shadow-lg"></div>
+                <div class="w-32 h-32 rounded-full bg-pink-200 border-4 border-white shadow-lg"></div>
+                <div class="w-32 h-32 rounded-full bg-green-200 border-4 border-white shadow-lg"></div>
+                <div class="w-32 h-32 rounded-full bg-yellow-200 border-4 border-white shadow-lg"></div>
+                <div class="w-32 h-32 rounded-full bg-purple-200 border-4 border-white shadow-lg"></div>
+            </div>
+            
+            <p class="text-center mt-8 text-gray-600">*Warna akan dikirim secara acak sesuai ketersediaan stok</p>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-12 bg-amber-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 gold-text">💬 Testimoni Pelanggan</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="p-6 rounded-lg testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-amber-200 flex items-center justify-center">
+                            <i data-feather="user" class="text-amber-700"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold">Bunda Rina - Jakarta</h4>
+                            <div class="flex text-amber-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"Anak saya yang biasanya susah fokus sekarang jadi semangat belajar pakai Smart Magic Book ini. Bisa dipakai berulang kali jadi sangat worth it!"</p>
+                </div>
+                
+                <div class="p-6 rounded-lg testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-amber-200 flex items-center justify-center">
+                            <i data-feather="user" class="text-amber-700"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold">Pak Andi - Bandung</h4>
+                            <div class="flex text-amber-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"Kualitasnya bagus banget untuk harganya. Anak kembar saya berebutan mau pakai buku ini. Pengiriman cepat dan packing aman."</p>
+                </div>
+                
+                <div class="p-6 rounded-lg testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-amber-200 flex items-center justify-center">
+                            <i data-feather="user" class="text-amber-700"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold">Mama Lulu - Surabaya</h4>
+                            <div class="flex text-amber-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"Awalnya ragu beli online, tapi setelah pakai puas banget. Anak saya yang 4 tahun sekarang bisa menulis angka dan huruf dengan lebih rapi."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Timer -->
+    <section class="py-12 bg-gradient-to-r from-amber-600 to-amber-500 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">⏰ PROMO SPESIAL HARI INI</h2>
+            <p class="text-xl mb-8">Harga akan kembali normal setelah:</p>
+            
+            <div class="flex justify-center gap-4 mb-8">
+                <div class="countdown-box px-6 py-4 rounded-lg">
+                    <div class="text-4xl font-bold" id="hours">12</div>
+                    <div class="text-sm">Jam</div>
+                </div>
+                <div class="countdown-box px-6 py-4 rounded-lg">
+                    <div class="text-4xl font-bold" id="minutes">34</div>
+                    <div class="text-sm">Menit</div>
+                </div>
+                <div class="countdown-box px-6 py-4 rounded-lg">
+                    <div class="text-4xl font-bold" id="seconds">56</div>
+                    <div class="text-sm">Detik</div>
+                </div>
+            </div>
+            
+            <div class="max-w-2xl mx-auto bg-white rounded-lg p-6 shadow-xl">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <div class="mb-4 md:mb-0">
+                        <div class="text-2xl font-bold text-amber-600">HARGA PROMO</div>
+                        <div class="text-4xl font-bold text-amber-600">Rp 80.000</div>
+                    </div>
+                    
+                    <div class="text-gray-500 text-center md:text-right">
+                        <div class="line-through">Harga Normal Rp 120.000</div>
+                        <div class="text-green-600 font-bold">Anda Hemat Rp 40.000 (33%)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Notes -->
+    <section class="py-8 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="bg-amber-50 p-6 rounded-lg">
+                <h3 class="font-bold text-lg mb-4 text-amber-700">📝 Catatan Penting:</h3>
+                <ul class="space-y-2">
+                    <li class="flex items-start">
+                        <i data-feather="truck" class="w-5 h-5 mr-2 text-amber-600 mt-0.5"></i>
+                        <span>Pengiriman 2 - 4 Hari Setelah Pemesanan</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="map-pin" class="w-5 h-5 mr-2 text-amber-600 mt-0.5"></i>
+                        <span>Mohon Isi Alamat Dengan Lengkap</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check-circle" class="w-5 h-5 mr-2 text-amber-600 mt-0.5"></i>
+                        <span>100% Product Original</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Images -->
+    <section class="py-8 bg-amber-50">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <img src="https://cdn.orderonline.id/uploads/images_2769851756828308628.png" alt="Promo Smart Magic Book" class="w-full h-auto rounded-lg shadow-md">
+                <img src="https://cdn.orderonline.id/uploads/images_2021871756828308266.png" alt="Promo Smart Magic Book" class="w-full h-auto rounded-lg shadow-md">
+                <img src="https://cdn.orderonline.id/uploads/images_6379121756828308968.png" alt="Promo Smart Magic Book" class="w-full h-auto rounded-lg shadow-md">
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form -->
+    <section id="order" class="py-12 bg-white">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-3xl font-bold text-center mb-8 gold-text">📦 Form Pemesanan</h2>
+            
+            <div class="bg-gradient-to-br from-amber-50 to-amber-100 p-6 md:p-8 rounded-xl shadow-lg border border-amber-200">
+                <div class="mb-6 text-center">
+                    <span class="bg-amber-200 text-amber-800 px-4 py-2 rounded-full text-lg font-bold inline-block mb-4">PROMO HARI INI: Rp 80.000</span>
+                    <p class="text-gray-600">Isi form berikut dengan data yang valid untuk proses pemesanan</p>
+                </div>
+                
+                <!-- OrderOnline Embed Code -->
+                <div class="ooef">
+                    <form class="orderonline-embed-form" data-username="vina" data-product-slug="smart-magic-book" data-product-id="68b71ab2d00c0d3df603db18" id="oo-embed-form-smart-magic-book-4463" data-origin="orderonline">
+                        <div class="ooef-loader">
+                            <style>
+                                .ooef-loader{visibility: hidden;opacity: 0;position: absolute;left: 0;right: 0;top: 0;bottom: 0;display: flex;justify-content: center;align-items: center;flex-direction: column;animation: ooLoadingIn 10s ease;-webkit-animation: ooLoadingIn 10s ease;animation-fill-mode: forwards;overflow: hidden}
+                                @keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}
+                                @-webkit-keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}
+                                .ooef-loader>div,.ooef-loader>div:after{border-radius: 50%;width: 2.5rem;height: 2.5rem}
+                                .ooef-loader>div{font-size: 10px;position: relative;text-indent: -9999em;border: .25rem solid #f5f5f5;border-left: .25rem solid #55c4cf;-webkit-transform: translateZ(0);-ms-transform: translateZ(0);transform: translateZ(0);-webkit-animation: ooLoading 1.1s infinite linear;animation: ooLoading 1.1s infinite linear}
+                                .ooef-loader.error>div{border-left: .25rem solid #ff4500;animation-duration: 5s}
+                                @-webkit-keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}
+                                @keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}
+                            </style>
+                            <div aria-live="polite" role="status"><div>Loading...</div></div>
+                        </div>
+                    </form>
+                </div>
+                
+                <script>
+                    if (typeof xLogError != 'function') {
+                        var xLogError = function (error) {
+                            var req = new XMLHttpRequest();
+                            var payload = JSON.stringify({
+                                url: document.location.href,
+                                line: error.line,
+                                stack: error.stack
+                            });
+                            var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
+                            req.open('POST', 'https://api.orderonline.id/log', true);
+                            req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+                            req.send(params);
+                        };
+                    }
+                    try {
+                        if (typeof xEmbedScript != 'function') {
+                            var xEmbedScript = function () {
+                                !function(w, d, e, v, id, t, s) {
+                                    if (d.getElementById(id)) return;
+                                    t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                                    s = d.getElementsByTagName(e)[0];
+                                    s.parentNode.insertBefore(t, s);
+                                }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.4', 'oo-embed-js');
+                            };
+                        }
+                        if (typeof xEmbedInit != 'function') {
+                            var xEmbedInit = function (w, n) {
+                                if (w.ooe) return;
+                                n = w.ooe = function() {
+                                    n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                                };
+                                if (!w._ooe) w._ooe = n;
+                                n.push = n;n.loaded = !0;n.version = '8.0.4';n.queue = [];
+                            };
+                        }
+                        xEmbedInit(window);
+                        ooe('setup', 'redirect', 'https://vina.orderonline.id');
+                        ooe('init', '5f17e00168e4c04c273e9925', '68b71ab2d00c0d3df603db18', null, 'oo-embed-form-smart-magic-book-4463', {
+                            "mode":"page",
+                            "action":"Klik untuk pemesanan",
+                            "title":"Form Pemesanan",
+                            "triggerPixel":false,
+                            "triggerGtm":false
+                        });
+                        if (!window.jQuery) {
+                            !function(w, d, e, v, id, t, s) {
+                                if (d.getElementById(id)) return;
+                                t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                                t.addEventListener('load', xEmbedScript);
+                                s = d.getElementsByTagName(e)[0];
+                                s.parentNode.insertBefore(t, s);
+                            }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery');
+                        } else {
+                            xEmbedScript();
+                        }
+                    } catch (e) {
+                        xLogError(e);
+                        throw e;
+                    }
+                </script>
+                <!-- End OrderOnline Embed Code -->
+                
+                <div class="mt-8 text-center text-sm text-gray-500">
+                    <p>Dengan mengisi form ini, Anda menyetujui <a href="#" class="text-amber-600 underline">Syarat & Ketentuan</a> kami</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-amber-900 text-amber-100 py-8">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h3 class="text-2xl font-bold mb-4 gold-text">SMART MAGIC BOOK</h3>
+                <p class="mb-6">Belajar Jadi Seru, Menulis Jadi Mainan! ✏️🧠</p>
+                
+                <div class="flex justify-center space-x-6 mb-6">
+                    <a href="#" class="text-amber-100 hover:text-white">
+                        <i data-feather="instagram" class="w-6 h-6"></i>
+                    </a>
+                    <a href="#" class="text-amber-100 hover:text-white">
+                        <i data-feather="facebook" class="w-6 h-6"></i>
+                    </a>
+                    <a href="#" class="text-amber-100 hover:text-white">
+                        <i data-feather="twitter" class="w-6 h-6"></i>
+                    </a>
+                    <a href="#" class="text-amber-100 hover:text-white">
+                        <i data-feather="mail" class="w-6 h-6"></i>
+                    </a>
+                </div>
+                
+                <p class="text-sm">© 2023 Smart Magic Book. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Countdown Timer Script -->
+    <script>
+        // Set the date we're counting down to (24 hours from now)
+        const countDownDate = new Date().getTime() + (24 * 60 * 60 * 1000);
+        
+        // Update the count down every 1 second
+        const x = setInterval(function() {
+            // Get today's date and time
+            const now = new Date().getTime();
+            
+            // Find the distance between now and the count down date
+            const distance = countDownDate - now;
+            
+            // Time calculations for hours, minutes and seconds
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            
+            // Display the result
+            document.getElementById("hours").innerHTML = hours.toString().padStart(2, '0');
+            document.getElementById("minutes").innerHTML = minutes.toString().padStart(2, '0');
+            document.getElementById("seconds").innerHTML = seconds.toString().padStart(2, '0');
+            
+            // If the count down is finished, show some text
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("hours").innerHTML = "00";
+                document.getElementById("minutes").innerHTML = "00";
+                document.getElementById("seconds").innerHTML = "00";
+            }
+        }, 1000);
+    </script>
+
+    <!-- Feather Icons -->
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
